@@ -31,10 +31,10 @@ class Patient(models.Model):
 
 #qabul holatini belgilaydi
 class Status(models.TextChoices):
-    PENDING='Pending' 'pending'
-    CONFIRMED='Confirmed' 'confirmed'
-    COMPLETED='Completed' 'completed'
-    CANCELED='Canceled' 'canceled'
+    PENDING = 'pending', 'Pending'
+    CONFIRMED = 'confirmed', 'Confirmed'
+    COMPLETED = 'completed', 'Completed'
+    CANCELED = 'canceled', 'Canceled'
 
 #qabul jarayoni qabulni belgilaydi
 class Appointment(models.Model):
@@ -56,7 +56,6 @@ class MedicalRecord(models.Model):
     created_at = models.DateTimeField(auto_now_add=True)
     class Meta:
         db_table = 'medical_record'
-
 
 
 
